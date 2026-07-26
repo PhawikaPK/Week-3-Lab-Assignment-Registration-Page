@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Page</title>
+</head>
+<body>
+
+    <a href="#main-content">Skip to main content</a>
+
+    <header>
+        <h1>User Registration</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About Us</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content">
+        <form action="#" method="post">
+            
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <div>
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" autocomplete="name" required minlength="3">
+                </div>
+
+                <div>
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </div>
+
+                <div>
+                    <label for="age">Age:</label>
+                    <input type="number" id="age" name="age" min="18" max="99">
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Account Details</legend>
+
+                <div>
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username" autocomplete="username" pattern="[A-Za-z0-9]{5,}" required>
+                </div>
+
+                <div>
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" autocomplete="new-password" required minlength="8">
+                    <small>Password must be at least 8 characters long.</small>
+                </div>
+
+                <div>
+                    <label for="gender">Gender:</label>
+                    <select id="gender" name="gender">
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                        <option value="other">Other</option>
+                        <option value="prefer-not-to-say">Prefer not to say</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <div>
+                <button type="submit">Register</button>
+            </div>
+
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Registration Page. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
