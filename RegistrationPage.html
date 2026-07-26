@@ -6,7 +6,7 @@
     <title>Registration Page</title>
 </head>
 <body>
-
+    <!-- AI audit Missing "Skip to Main Content" link -->
     <a href="#main-content">Skip to main content</a>
 
     <header>
@@ -26,6 +26,7 @@
             <fieldset>
                 <legend>Personal Information</legend>
 
+                <!-- AI audit flagged Missing autocomplete attributes on form inputs -->
                 <div>
                     <label for="fullname">Full Name:</label>
                     <input type="text" id="fullname" name="fullname" autocomplete="name" required minlength="3">
@@ -50,6 +51,7 @@
                     <input type="text" id="username" name="username" autocomplete="username" pattern="[A-Za-z0-9]{5,}" required>
                 </div>
 
+                <!-- AI audit flagged Missing clear requirements for password field -->
                 <div>
                     <label for="password">Password:</label>
                     <input type="password" id="password" name="password" autocomplete="new-password" required minlength="8">
